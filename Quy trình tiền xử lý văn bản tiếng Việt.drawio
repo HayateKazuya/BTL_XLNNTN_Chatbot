@@ -1,0 +1,52 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Trang-1" id="2HcBYR_KOE3aAegeqFY6">
+    <mxGraphModel dx="1310" dy="1005" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="q42U7UMPgnsmls-06VEv-16" edge="1" parent="1" source="q42U7UMPgnsmls-06VEv-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="q42U7UMPgnsmls-06VEv-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q42U7UMPgnsmls-06VEv-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=16;fontColor=#1B1F24;fillColor=#EEF4FF;fontFamily=Times New Roman;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;Văn bản quy chế / câu hỏi người dùng&lt;/b&gt;" vertex="1">
+          <mxGeometry height="68" width="360" x="-207" y="-70" as="geometry" />
+        </mxCell>
+        <mxCell id="q42U7UMPgnsmls-06VEv-17" edge="1" parent="1" source="q42U7UMPgnsmls-06VEv-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="q42U7UMPgnsmls-06VEv-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q42U7UMPgnsmls-06VEv-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=15;fontColor=#1B1F24;fillColor=#EEF4FF;fontFamily=Times New Roman;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;1. Chuẩn hóa văn bản&lt;/b&gt;&lt;br&gt;Unicode NFC, chữ thường, chuẩn hóa dấu thanh &amp;amp; i/y,&lt;br&gt;số thập phân (1,55 → 1.55), số đếm (04 → 4), L&amp;amp;R / S&amp;amp;W" vertex="1">
+          <mxGeometry height="96" width="360" x="-207" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="q42U7UMPgnsmls-06VEv-18" edge="1" parent="1" source="q42U7UMPgnsmls-06VEv-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="q42U7UMPgnsmls-06VEv-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q42U7UMPgnsmls-06VEv-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=15;fontColor=#1B1F24;fillColor=#EEF4FF;fontFamily=Times New Roman;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;2. Mở rộng viết tắt / teencode &amp;amp; đồng nhất ký hiệu&lt;/b&gt;&lt;br&gt;ko → không, tc → tín chỉ, cđr → chuẩn đầu ra,&lt;br&gt;K69 → khóa 69, TATH 1 → tiếng anh tổng hợp 1" vertex="1">
+          <mxGeometry height="96" width="360" x="-207" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="q42U7UMPgnsmls-06VEv-22" edge="1" parent="1" source="q42U7UMPgnsmls-06VEv-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="q42U7UMPgnsmls-06VEv-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q42U7UMPgnsmls-06VEv-25" edge="1" parent="1" source="q42U7UMPgnsmls-06VEv-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="q42U7UMPgnsmls-06VEv-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q42U7UMPgnsmls-06VEv-26" edge="1" parent="1" source="q42U7UMPgnsmls-06VEv-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="q42U7UMPgnsmls-06VEv-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q42U7UMPgnsmls-06VEv-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=15;fontColor=#1B1F24;fillColor=#EEF4FF;fontFamily=Times New Roman;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;3. Tách từ tiếng Việt&lt;/b&gt;&lt;br&gt;Underthesea + từ điển thuật ngữ quy chế HUMG&lt;br&gt;(bảo toàn ký hiệu điểm chữ A+, B+, C+, D+)" vertex="1">
+          <mxGeometry height="96" width="360" x="-207" y="322" as="geometry" />
+        </mxCell>
+        <mxCell id="q42U7UMPgnsmls-06VEv-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=15;fontColor=#1B1F24;fillColor=#EEF4FF;fontFamily=Times New Roman;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;[Đầu ra A]&lt;/b&gt;&lt;br&gt;Có dấu, đã tách từ&lt;br&gt;&lt;i&gt;(cho PhoBERT)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="124" width="164" x="-309" y="476" as="geometry" />
+        </mxCell>
+        <mxCell id="q42U7UMPgnsmls-06VEv-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=15;fontColor=#1B1F24;fillColor=#EEF4FF;fontFamily=Times New Roman;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;[Đầu ra B]&lt;/b&gt;&lt;br&gt;Bỏ stopword chọn lọc,&lt;br&gt;giữ từ điều kiện &amp;amp; &quot;một&quot;&lt;br&gt;&lt;i&gt;(cho TF-IDF, BM25)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="124" width="164" x="-109" y="476" as="geometry" />
+        </mxCell>
+        <mxCell id="q42U7UMPgnsmls-06VEv-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=15;fontColor=#1B1F24;fillColor=#EEF4FF;fontFamily=Times New Roman;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;[Đầu ra C]&lt;/b&gt;&lt;br&gt;Bản không dấu,&lt;br&gt;giữ số thập phân &amp;amp; A+..D+&lt;br&gt;&lt;i&gt;(cho câu hỏi không dấu)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="124" width="164" x="91" y="476" as="geometry" />
+        </mxCell>
+        <mxCell id="q42U7UMPgnsmls-06VEv-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;fontColor=#1B1F24;fontFamily=Times New Roman;" value="&lt;i&gt;Ghi chú: Với mô hình đa ngữ (multilingual-e5, bge-m3), sử dụng văn bản sau Bước 2 (không tách từ).&lt;br&gt;Câu hỏi không dấu hoặc gõ trộn thiếu dấu được chuẩn hóa và đối sánh trực tiếp trên [Đầu ra C].&lt;/i&gt;" vertex="1">
+          <mxGeometry height="48" width="564" x="-309" y="616" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
